@@ -1,0 +1,7 @@
+# mod-myhome 配置文件
+# 家园专属地图ID
+MYHOME_ZONE_ID = 876
+# 是否启用家园进入/离开通知
+MYHOME_ENABLE_NOTIFICATION = 1
+# 是否启用调试日志
+MYHOME_DEBUG_LOG = 1
